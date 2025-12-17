@@ -1,0 +1,24 @@
+streamlit==1.36.0
+
+# Core LangChain
+langchain==0.2.11
+langchain-core==0.2.27
+langchain-community==0.2.10
+
+# Google Gemini API
+langchain-google-genai==1.0.7
+google-generativeai==0.7.2
+
+# Vector DB + Embeddings
+faiss-cpu==1.7.4
+sentence-transformers==2.6.1
+
+# Document parsing
+unstructured==0.14.7
+
+# Dotenv
+python-dotenv==1.0.1
+
+tqdm==4.66.4
+requests==2.32.3
+numpy==1.26.4
